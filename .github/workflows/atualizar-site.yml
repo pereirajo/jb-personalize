@@ -1,0 +1,72 @@
+name: Atualizar site
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # confere a planilha a cada 30 minutos
+  workflow_dispatch:          # botão "Run workflow" para atualizar na hora
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  PLANILHA_CSV: ${{ vars.PLANILHA_CSV }}
+  SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    outputs:
+      gerar: ${{ steps.mudou.outputs.gerar }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: A planilha mudou?
+        id: mudou
+        run: |
+          if [ -n "$PLANILHA_CSV" ]; then curl -fsSL "$PLANILHA_CSV" -o /tmp/planilha.csv; else cp produtos-exemplo.csv /tmp/planilha.csv; fi
+          novo=$(sha256sum /tmp/planilha.csv | cut -d' ' -f1)
+          antigo=$(cat dados/planilha.sha256 2>/dev/null || true)
+          if [ "$novo" = "$antigo" ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "gerar=nao" >> "$GITHUB_OUTPUT"; echo "Nada mudou na planilha."
+          else
+            echo "gerar=sim" >> "$GITHUB_OUTPUT"; echo "$novo" > dados/planilha.sha256
+            cp /tmp/planilha.csv dados/planilha.csv
+          fi
+          # O GitHub desliga agendamentos de repositórios parados há 60 dias: registra um sinal de vida a cada ~45 dias
+          if [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt 3888000 ]; then date -u +%FT%TZ > dados/ultima-verificacao.txt; fi
+          git config user.name "jb-catalogo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados
+          git diff --cached --quiet || (git commit -m "Atualiza catálogo a partir da planilha" && git push)
+
+  publicar:
+    needs: verificar
+    if: needs.verificar.outputs.gerar == 'sim'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gerar site
+        run: |
+          pip install --quiet pillow
+          PLANILHA_CSV=dados/planilha.csv python gerar.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
