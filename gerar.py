@@ -63,8 +63,8 @@ def preco_texto(p):
     return brl(p["preco_de"])
 
 def mensagem_wa(cfg, p):
-    return (f"Oi, Camila! 💖 Escolhi este modelo no catálogo:\n\n*{p['nome']}*\nCódigo: *{p['codigo']}*\n"
-            f"{cfg['site_url']}/p/{quote(p['codigo'])}/\n\nPara personalizar:\n• Nome: \n• Tema/cores: \n• Quantidade: 1")
+    return (f"Oi, Camila! Escolhi este modelo no catálogo:\n\n*{p['nome']}*\nCódigo: *{p['codigo']}*\n"
+            f"{cfg['site_url']}/p/{quote(p['codigo'])}/\n\nPara personalizar:\n- Nome: \n- Tema/cores: \n- Quantidade: 1")
 
 def og_tags(titulo, descricao, url, imagem):
     e = html.escape
@@ -128,7 +128,7 @@ def main():
                      "__PRECO__": e(preco_texto(p)), "__OPCOES__": (f'<p class="desc"><b>{e(p["opcoes"].split(":",1)[0])}:</b> {e(p["opcoes"].split(":",1)[1])}</p>' if ":" in p["opcoes"] else ""), "__DESCRICAO__": e(p["descricao"]),
                      "__FOTO__": f"../../{p['fotos'][0]}", "__MINIATURAS__": miniaturas,
                      "__WA__": e(f"https://wa.me/{cfg['whatsapp']}?text={quote(mensagem_wa(cfg, p))}"),
-                     "__WA_GERAL__": e(f"https://wa.me/{cfg['whatsapp']}?text={quote('Oi, Camila! 💖 Vim pelo catálogo da JB Personalize.')}"),
+                     "__WA_GERAL__": e(f"https://wa.me/{cfg['whatsapp']}?text={quote('Oi, Camila! Vim pelo catálogo da JB Personalize.')}"),
                      "__SHOPEE__": shopee, "__DESC_META__": e(desc_curta)}.items():
             pag = pag.replace(k, v)
         os.makedirs(os.path.join(SAIDA, "p", p["codigo"]), exist_ok=True)

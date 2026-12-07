@@ -127,7 +127,7 @@ function render(){
 function abrir(i){
   const p = produtos[i];
   const link = linkProduto(p);
-  const msg = `Oi, Camila! 💖 Escolhi este modelo no catálogo:\n\n*${p.nome}*\nCódigo: *${p.codigo}*\n${link}\n\nPara personalizar:\n• Nome: \n• Tema/cores: \n• Quantidade: 1`;
+  const msg = `Oi, Camila! Escolhi este modelo no catálogo:\n\n*${p.nome}*\nCódigo: *${p.codigo}*\n${link}\n\nPara personalizar:\n- Nome: \n- Tema/cores: \n- Quantidade: 1`;
   const m = $("#modal");
   m.innerHTML = `<div class="modal">
     <div class="galeria"><button class="fechar" aria-label="Fechar">×</button>
@@ -164,7 +164,7 @@ $("#grade").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)
 $("#busca").addEventListener("input",render);
 
 (async()=>{
-  const geral = waLink("Oi, Camila! 💖 Vim pelo catálogo da JB Personalize e queria fazer um pedido.");
+  const geral = waLink("Oi, Camila! Vim pelo catálogo da JB Personalize e queria fazer um pedido.");
   $("#waTopo").href = $("#waFab").href = geral;
   $("#lnkShopee").href = CONFIG.shopee; $("#lnkInsta").href = CONFIG.instagram;
   produtos = PRODUTOS;
