@@ -1,25 +1,317 @@
-codigo,nome,categoria,preco_de,preco_ate,descricao,fotos,link_shopee,destaque,ativo
-"AG01","Agenda 2027 Feminina Personalizada | Capa Dura | 1 e 2 dias por página","Agendas e planners","70","83","Capa dura com arte floral delicada e seu nome em destaque. Escolha entre 1 ou 2 dias por página.
-Elástico e acabamento em wire-o dourado.","fotos-exemplo/a00.jpg","","Mais vendida",sim
-"AG02","Agenda 2027 Profissional Personalizada com Nome","Agendas e planners","70","85","Ideal para profissionais: organização de clientes, horários e finanças. Capa com seu logo ou monograma.","fotos-exemplo/a03.jpg","","Favorita",sim
-"AG03","Agenda 2027 Borboleta Floral com Controle Financeiro","Agendas e planners","69","85","Planejamento diário com páginas de controle financeiro. Capa personalizada com nome e profissão.","fotos-exemplo/a02.jpg","","",sim
-"AG04","Agenda 2027 Feminina com Nome | Planner Diário","Agendas e planners","70","80","Capa com borboleta e frase inspiradora, personalizada com seu nome.","fotos-exemplo/a04.jpg","","",sim
-"AG05","Agenda Planner Datado 2027 Bruxinho","Agendas e planners","68","","Planner datado com tema de bruxinhos, personalizado com o nome.","fotos-exemplo/a05.jpg","","",sim
-"AG06","Agenda 2027 Um Versículo por Dia | Cristã Personalizada","Agendas e planners","","","Um versículo para cada dia do ano, com capa floral e seu nome.","fotos-exemplo/a10.jpg","","",sim
-"AG07","Planner 2027 Personalizado","Agendas e planners","","","Planner com capa em arte floral fina e nome em dourado.","fotos-exemplo/a12.jpg","","",sim
-"AG08","Agenda 2026 Jardim Datada com Nome","Agendas e planners","70","","Capa jardim em aquarela com laço e pingente.","fotos-exemplo/b00.jpg","","",sim
-"AG09","Planner Agenda 2027 com Sua Arte ou Nosso Tema","Agendas e planners","69","","Mande sua arte ou escolha um dos nossos temas.","fotos-exemplo/b01.jpg","","",sim
-"AG10","Agenda Escolar 2027 Menina e Menino | Vários Temas","Agendas e planners","55","60","Agenda escolar com tema à escolha e nome da criança.","fotos-exemplo/b02.jpg","","Volta às aulas",sim
-"AG11","Agenda Profissional para Clientes | Tucanos","Agendas e planners","65","79","Organização de clientes e agendamentos, capa com sua identidade visual.","fotos-exemplo/b03.jpg","","",sim
-"AG12","Agenda de Agendamentos de Clientes 2027 | Capa com Foto","Agendas e planners","69,99","","Agenda anual datada com a sua foto na capa. Perfeita para salões e estúdios.","fotos-exemplo/b04.jpg","","",sim
-"CD01","Caderno de Anotações Campo Vermelho | 100 folhas","Cadernos e cadernetas","","","Caderno wire-o com capa em ilustração e nome.","fotos-exemplo/a13.jpg","","",sim
-"CD02","Caderno de Anotações Ursinho | 100 folhas","Cadernos e cadernetas","","","Capa com frase “Diferente, quem eu sou” e pingente de borla.","fotos-exemplo/a14.jpg","","",sim
-"CD03","Caderno de Anotações Jesus | 100 folhas","Cadernos e cadernetas","","","Capa com o Bom Pastor, personalizada com nome. Ótimo presente para pastores e líderes.","fotos-exemplo/a15.jpg","","",sim
-"CD04","Caderno de Brochura Grande A4 | 48 ou 96 folhas","Cadernos e cadernetas","29,9","48,9","Caderno escolar brochura com tema e nome do aluno.","fotos-exemplo/b05.jpg","","",sim
-"CD05","Caderno Cartas para Deus | 160 páginas","Cadernos e cadernetas","","","Caderno de oração e devocional, capa xadrez delicada.","fotos-exemplo/b14.jpg","","",sim
-"CD06","Caderneta de Vacinação Personalizada | Menino","Cadernos e cadernetas","","","Capa para caderneta de saúde com nome do bebê. Vários temas.","fotos-exemplo/b15.jpg","","",sim
-"CD07","Kit de Divisórias","Cadernos e cadernetas","","","Divisórias em tons pastel para organizar seu planner ou caderno.","fotos-exemplo/a11.jpg","","",sim
-"BT01","Bottons Personalizados Outubro Rosa e Novembro Azul","Bottons, ímãs e chaveiros","69,9","278,9","Bottons para campanhas de conscientização. Ideal para empresas, escolas e unidades de saúde. Valores por quantidade.","fotos-exemplo/a01.jpg fotos-exemplo/b10.jpg","","Campanhas",sim
-"BT02","Ímãs de Geladeira com Foto","Bottons, ímãs e chaveiros","","","Ímãs redondos com suas fotos favoritas. Lembrança perfeita para casais e famílias.","fotos-exemplo/b11.jpg","","",sim
-"BT03","Kit de Bottons Temáticos | 6 unidades 4,4 cm","Bottons, ímãs e chaveiros","","","Kit com 6 bottons broche alfinete de 4,4 cm, no tema que você quiser.","fotos-exemplo/b12.jpg","","",sim
-"BT04","Chaveiro Botton 4,4 cm | Lembrancinha Personalizada","Bottons, ímãs e chaveiros","","","Chaveiro com foto e borla. Lembrancinha para professores, aniversários e formaturas.","fotos-exemplo/b13.jpg","","",sim
+codigo,nome,categoria,preco_de,preco_ate,descricao,opcoes,fotos,link_shopee,destaque,ativo
+AG01,2027 Agenda Profissional Personalizada com Nome – Organização de Clientes e Agendamentos 2027 COM LOGO SUA,Agendas e planners,70.0,85.0,,"Capa: Rosa, Lilás Com Laço, Flores Douradas, Tucanos, Dourada Com Marmore","https://cf.shopee.com.br/file/br-11134201-820md-muwq1thbphj49f
+https://cf.shopee.com.br/file/br-11134201-820lc-mvtlgw3xtz4383
+https://cf.shopee.com.br/file/br-11134201-820ma-mvtlgs03oetecd
+https://cf.shopee.com.br/file/br-11134201-820l5-mvtlma3wm96re7
+https://cf.shopee.com.br/file/br-11134207-820lm-mvtk3vv5haf769
+https://cf.shopee.com.br/file/br-11134201-820lm-mvtlg9yr3s3k49
+https://cf.shopee.com.br/file/br-11134201-820lw-mvtlg9yr9edc08
+https://cf.shopee.com.br/file/br-11134201-820me-mvz8uefk4ttv53",https://shopee.com.br/product/932328654/23694687266,,sim
+AG02,AGENDA ESCOLAR NÃO DATADA – A5 | Personalizada,Agendas e planners,60.0,,,"Temas: Tema 1, Tema 2, Tema 3, Tema 4, Tema 5, Tema 6, Tema 7, Tema 8, Tema 9, Tema 10, Tema 11, Tema 12, Tema 13, Tema 14, Tema 15, Tema 16, Tema 17, Tema 18, Tema 19, Tema 20, Tema 21","https://cf.shopee.com.br/file/br-11134207-81z1k-mi8rhjmjrfur74
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi8rhjmj6dc35a
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi8rhjmjq1ab2c
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi8rhjmk5hj5da
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi8rhjmci68681
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi8rhjmqh1j69e
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi8rhjmckzd20c
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi8rhjmk6w3lc4
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi8rhjmcmdxi8c",https://shopee.com.br/product/932328654/58201930612,,sim
+AG03,Agenda 202 Borboleta Floral – Planejamento Diário com Controle Financeiro Capa Dura Espiral,Agendas e planners,69.0,85.0,,"Capa: Aves, Borb.Marmorizada + Logo, Arte Com Logo + Aprov.","https://cf.shopee.com.br/file/br-11134207-820lj-mw036h819dz6cb
+https://cf.shopee.com.br/file/br-11134207-820me-mwahdlo1agox54
+https://cf.shopee.com.br/file/br-11134207-820lx-mw036h813rpea5
+https://cf.shopee.com.br/file/br-11134207-81ztc-mj5m0b24bzeu42
+https://cf.shopee.com.br/file/br-11134207-81ztc-mj5m0b24esjqf3
+https://cf.shopee.com.br/file/br-11134207-81ztc-mj5m0b24ddza7f
+https://cf.shopee.com.br/file/br-11134207-820m6-mw036h816kua0b
+https://cf.shopee.com.br/file/br-11134207-820li-mw0486buja4h69",https://shopee.com.br/product/932328654/22299284843,,sim
+AG04,Agenda 2026 Personalizada Jardim Datada com nome,Agendas e planners,70.0,,,,"https://cf.shopee.com.br/file/br-11134207-81ztc-mkbe0ngpj400db
+https://cf.shopee.com.br/file/br-11134207-81ztc-mkbe0ngp7vggdb
+https://cf.shopee.com.br/file/br-11134207-81ztc-mkbe0ngp9a0wf5
+https://cf.shopee.com.br/file/br-11134207-81ztc-mkbe0ngpaolcea
+https://cf.shopee.com.br/file/br-11134207-81ztc-mkbe0ngpc35s89
+https://cf.shopee.com.br/file/br-11134207-81ztc-mkbe0ngpewaodb
+https://cf.shopee.com.br/file/br-11134207-81ztc-mkbe0ngpdhq8a3
+https://cf.shopee.com.br/file/br-11134207-81ztc-mkbe0ngphpfk8d
+https://cf.shopee.com.br/file/br-11134207-81ztc-mkbe0ngpgav465",https://shopee.com.br/product/932328654/58204664719,,sim
+AG05,Agenda 2027 - Um versículo por dia - Cristã Personalizada,Agendas e planners,79.0,,,"Capa: Ela Caminha Com Deus, Aves Do Céu, A Cada Flor, Arte + Logo","https://cf.shopee.com.br/file/br-11134207-820lc-mwah2k156akg92
+https://cf.shopee.com.br/file/br-11134207-820mb-mwahdlo14uf5ae
+https://cf.shopee.com.br/file/br-11134207-820lu-mwahdlo168zla1
+https://cf.shopee.com.br/file/br-11134207-820lx-mwah2k15epz4c4
+https://cf.shopee.com.br/file/br-11134207-820ld-mwah2k15hj40dd
+https://cf.shopee.com.br/file/br-11134207-820m7-mwahdlo13fup6f",https://shopee.com.br/product/932328654/58202950441,,sim
+AG06,Agenda 2027 Feminina Personalizada com Nome Planner Diário,Agendas e planners,70.0,80.0,,"Capa: Borboleta, Laço, Dourada, Aves, Ela Caminha Com Deus","https://cf.shopee.com.br/file/br-11134207-820lr-mwaknqjitpfl81
+https://cf.shopee.com.br/file/br-11134207-820ll-mwaknqjisav50f
+https://cf.shopee.com.br/file/br-11134207-820mh-mvtmzveuss8x7e
+https://cf.shopee.com.br/file/br-11134207-820lj-mwaknqjizbpda8
+https://cf.shopee.com.br/file/br-11134201-820lo-mulgrm70ln29f4
+https://cf.shopee.com.br/file/br-11134201-820le-mulgrmbscy6acc
+https://cf.shopee.com.br/file/br-11134201-820ln-mulgrm946h3682
+https://cf.shopee.com.br/file/br-11134201-820lw-mulgrm9jzcaq62
+https://cf.shopee.com.br/file/br-11134201-820md-mulgrm990ni9b5",https://shopee.com.br/product/932328654/58271095191,,sim
+AG07,Agenda 2027 Feminina Personalizada | Capa Dura | 1 e 2 Dia por Página,Agendas e planners,70.0,83.0,,"Temas capa: 1 Laço Lilás, 4 Rosa Com Flores, 2 Beija Flor, 5  Flores Douradas, 3 Capa Marrom Com Flor, Capa + Minha Logo+Provaçãoarte, 6 Ela Caminha Com Deus, Borboleta","https://cf.shopee.com.br/file/br-11134207-820l4-mvtmh1tb5wqp3d
+https://cf.shopee.com.br/file/br-11134207-820l7-mvtmh1tb7bb549
+https://cf.shopee.com.br/file/br-11134201-820ly-mw9berf7cdts25
+https://cf.shopee.com.br/file/br-11134207-820lw-mvtmh1tbbj0h33
+https://cf.shopee.com.br/file/br-11134207-820lu-mukws21nf5dsdc
+https://cf.shopee.com.br/file/br-11134207-820m4-mukws21nhyioc1
+https://cf.shopee.com.br/file/br-11134207-820lt-mukws21njd344a
+https://cf.shopee.com.br/file/br-11134207-820lw-mukws21nkrnkb2
+https://cf.shopee.com.br/file/br-11134207-820lc-mulbyurz8w7478",https://shopee.com.br/product/932328654/58266694587,,sim
+AG08,Agenda De Agendamentos Clientes Anual Datada 2027 - Capa Personalizada Foto- Logo,Agendas e planners,69.99,,,"Capa: Minha Logo, Minha Foto","https://cf.shopee.com.br/file/br-11134207-820lp-mv64xf1lqnswd5
+https://cf.shopee.com.br/file/br-11134207-820m3-mv64235e4nwh47
+https://cf.shopee.com.br/file/br-11134207-820l5-mv64235e7h1d49",https://shopee.com.br/product/932328654/58272342154,,sim
+AG09,Agenda Escolar 2027 Menina e menino - Vários Temas,Agendas e planners,55.0,60.0,,"Temas capa: Ursinho, Ursinho Carro, Menina Unicornio, Ursinha Girassol, Menino Astro, Avião, Dino, Ursinho Aviador, Menina Com Laço, Futebol, Safari, Sereira, Fadinhas, Unicornio, O Meu Tema (Enviar A Arte)","https://cf.shopee.com.br/file/br-11134207-820mg-mvg59r4zol4x22
+https://cf.shopee.com.br/file/br-11134207-820lh-mvg62p5gvv9dd5
+https://cf.shopee.com.br/file/br-11134207-820lw-mvg6ij4m5hxeb3
+https://cf.shopee.com.br/file/br-11134207-820lp-mvg59r59pkaq9d
+https://cf.shopee.com.br/file/br-11134207-820m7-mvg59r59qyv62a
+https://cf.shopee.com.br/file/br-11134207-820me-mvg59r59sdfm18
+https://cf.shopee.com.br/file/br-11134207-820m8-mvg59r59ts0205
+https://cf.shopee.com.br/file/br-11134207-820ly-mvg6ij4m8b2a67",https://shopee.com.br/product/932328654/58272902882,,sim
+AG10,Agenda Planner Datado 2027 Harry Potter personalizada,Agendas e planners,68.0,,,"Temas capa: Capa Elementos, Hermione, Expresso Hogwarts, Casas De Hogwarts","https://cf.shopee.com.br/file/br-11134207-820m8-mwahdlo1924hf3
+https://cf.shopee.com.br/file/br-11134207-820ls-mwajqwi6se0y60
+https://cf.shopee.com.br/file/br-11134207-820m4-mwajqwi6wlqa08
+https://cf.shopee.com.br/file/br-11134207-820l7-mwajqwi6y0aqfd
+https://cf.shopee.com.br/file/br-11134207-820m7-mwajqwi70tfm07",https://shopee.com.br/product/932328654/58274693891,,sim
+AG11,Agenda Profissional Personalizada com Nome – Organização de Clientes e Agendamentos 2027 COM LOGO SUA,Agendas e planners,65.0,79.0,,"Miolo: 1 Dia Por Pág, 2 Dias Por Pág","https://cf.shopee.com.br/file/br-11134207-820m3-mvdjj18dqjuq0b
+https://cf.shopee.com.br/file/br-11134207-820lt-mvdjj18dryf6f5
+https://cf.shopee.com.br/file/br-11134207-820m2-mvdjj18dtczm45
+https://cf.shopee.com.br/file/br-11134207-820le-mvdjj18durk214",https://shopee.com.br/product/932328654/58222702201,,sim
+AG12,Agenda do Professor 2026–2027 | Personalizada,Agendas e planners,59.9,70.0,,"Capa: Capa Jardim, Capa Coruja","https://cf.shopee.com.br/file/br-11134207-820l9-mr7fblhkahol58
+https://cf.shopee.com.br/file/br-11134207-820lm-mr7fblhkdath25
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjhhl2c7q22r20
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjhhl2byh5hica
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjhhl2bxnnk376
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjhhl2ceo35ua6
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjhhl2c44tttff
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjhhl2cemole79",https://shopee.com.br/product/932328654/23699296752,,sim
+AG13,Planner 2027 personalizado,Agendas e planners,70.0,,,"Capa: Laço, Flores Douradas, Tucanos, Dourada, Onça Vermelha, Minha Logo+ Arte Feita Por Nos, Minha Logo E Minha Capa","https://cf.shopee.com.br/file/br-11134207-820ld-mw7adek3pjwg90
+https://cf.shopee.com.br/file/br-11134207-820me-mw7adekjjugzf9
+https://cf.shopee.com.br/file/br-11134207-820m2-mw7adek3ebcw27
+https://cf.shopee.com.br/file/br-11134207-820lr-mw7adek3h4hsd5
+https://cf.shopee.com.br/file/br-11134207-820ls-mw7adek3jxmo5d
+https://cf.shopee.com.br/file/br-11134207-820lo-mw7adek3lc7481
+https://cf.shopee.com.br/file/br-11134207-820ls-mw7adek3mqrk25",https://shopee.com.br/product/932328654/23599202453,,sim
+AG14,Planner AGENDA 2027 Personalizado com sua arte ou nosso tema,Agendas e planners,69.0,,,"Capa: Marmorizado Branco, Marmorizado Nude, Laço","https://cf.shopee.com.br/file/br-11134207-820l7-mvtmh1tb7bb549
+https://cf.shopee.com.br/file/br-11134207-820li-musdw3e70n4162
+https://cf.shopee.com.br/file/br-11134207-820l4-musdw3e7bvnlf0
+https://cf.shopee.com.br/file/br-11134207-820lk-muse9rus7dhce5
+https://cf.shopee.com.br/file/br-11134207-820m0-muse9rus8s1s12
+https://cf.shopee.com.br/file/br-11134207-820lr-muse9rusa6m82e
+https://cf.shopee.com.br/file/br-11134207-820mb-muse9rusbl6o60
+https://cf.shopee.com.br/file/br-11134207-820me-muse9rusczr4bf
+https://cf.shopee.com.br/file/br-11134201-820l7-muxs8fm0uvpca3",https://shopee.com.br/product/932328654/58251766840,,sim
+CD01,Caderneta De Vacinação Saúde Menina Personalizada C/Nome Vários Temas Envio Imediato.,Cadernos e cadernetas,55.9,,,"Temas: Ursinhos, Jardim, Alfabeto Borboletas, Dino, Alfabeto Leãozinho, Jardim Das Borboletas Alfabeto, Linho Azul, Astronauta, Safari, Hot Wheels, Bailarina, Ursinho Fofo, Jardim Lilás, Trator, Ursinha Princesa, Arco-Íris","https://cf.shopee.com.br/file/br-11134207-820m6-mr0ot1rljy1326
+https://cf.shopee.com.br/file/br-11134207-820l9-mr0ot1rlo5qf41
+https://cf.shopee.com.br/file/br-11134207-820mb-mr0ot1rllclj92
+https://cf.shopee.com.br/file/br-11134207-820mc-mr0ot1rlmr5z7e
+https://cf.shopee.com.br/file/br-11134207-820lk-mr0ot1rlpkav24
+https://cf.shopee.com.br/file/br-11134207-820mc-mr0pfbjvuryd42
+https://cf.shopee.com.br/file/br-11134207-820ld-mr0pfbjvw6it6e",https://shopee.com.br/product/932328654/58264900141,,sim
+CD02,Caderneta De Vacinação Saúde Menina Personalizada C/Nome Vários Temas Envio Imediato.,Cadernos e cadernetas,55.9,,,"Temas: Ursinhos, Jardim, Alfabeto Borboletas, Dino, Alfabeto Leãozinho, Jardim Das Borboletas Alfabeto, Linho Azul, Astronauta, Safari, Hot Wheels, Bailarina, Ursinho Fofo, Jardim Lilás, Trator, Ursinha Princesa, Arco-Íris","https://cf.shopee.com.br/file/br-11134207-820li-mr0kbh1fzapy3a
+https://cf.shopee.com.br/file/br-11134207-820lk-mr0kbh1g0paeb5
+https://cf.shopee.com.br/file/br-11134207-820lf-mr0kbh1g23uu9b
+https://cf.shopee.com.br/file/br-11134207-820ma-mr0n4wdxqkna08
+https://cf.shopee.com.br/file/br-11134207-820mb-mr0n4wdxrz7q4a
+https://cf.shopee.com.br/file/br-11134207-820lo-mr0n4wdxtds67f
+https://cf.shopee.com.br/file/br-11134207-820m9-mr0oie76smpze4
+https://cf.shopee.com.br/file/br-11134207-820ls-mr0oie76r85j00",https://shopee.com.br/product/932328654/58214873641,,sim
+CD03,Caderneta De Vacinação Saúde Menino Personalizada C/Nome Vários Temas Envio Imediato.,Cadernos e cadernetas,55.9,,,"Temas: Safari, Jardim Das Borboletas, Ursinho Balões, Trator, Dino, Linho Azul, Alfabeto Borboletas, Bailarina, Jardim Da Arvore Florida, Ovelha, Astronauta, Ursinho Aviãozinho Azul, Alfabeto Borboletas Pink, Ursinho Na Nuvem, Ursinha Princesa","https://cf.shopee.com.br/file/br-11134207-820l6-msmvg5wr7c3p63
+https://cf.shopee.com.br/file/br-11134207-820ma-msmvg5wr8qo5ca
+https://cf.shopee.com.br/file/br-11134207-820lv-msmvjq7l8cuf00
+https://cf.shopee.com.br/file/br-11134207-820m2-msmvjq7gxudhe4
+https://cf.shopee.com.br/file/br-11134207-820le-msmvjq7h0nid62
+https://cf.shopee.com.br/file/br-11134207-820le-msmvjq7gz8xx43
+https://cf.shopee.com.br/file/br-11134207-820l4-msmvjq7h222t9a
+https://cf.shopee.com.br/file/br-11134207-820lc-mr0n4wdy4mbq2d
+https://cf.shopee.com.br/file/br-11134207-820lb-mr0ot1rlcx6v64",https://shopee.com.br/product/932328654/23194695813,,sim
+CD04,Caderneta de Vacina Personalizada Atualizada,Cadernos e cadernetas,58.0,72.0,,"Caderneta de saúde: Caderneta Sem Porta Certidão, Caderneta + Porta Certidão","https://cf.shopee.com.br/file/br-11134207-820l9-mr09yxwtqadjc7
+https://cf.shopee.com.br/file/br-11134207-820ln-mqyzqdri5qmf5e
+https://cf.shopee.com.br/file/br-11134207-820mh-mqyzqdri1ix361
+https://cf.shopee.com.br/file/br-11134207-820lo-mqyzqdri756v73
+https://cf.shopee.com.br/file/br-11134207-820lw-mqyzqdri8jrb8b
+https://cf.shopee.com.br/file/br-11134207-820ls-mqyzqdri4c1z56
+https://cf.shopee.com.br/file/br-11134207-820m3-mqyzqdri2xhj8b",https://shopee.com.br/product/932328654/58264792111,,sim
+CD05,Caderneta de Vacinação Personalizada Astronauta – Capa Dura – Porta Documentos – Miolo SUS,Cadernos e cadernetas,60.0,,,,"https://cf.shopee.com.br/file/br-11134207-81z1k-mh9ecn1tyozkf5
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9ecn23zoxsdf
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9ecn243wn48f
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9ecn2413i81a
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9ecn242i2off",https://shopee.com.br/product/932328654/23994681283,,sim
+CD06,Caderneta de Vacinação Personalizada Jardim Encantado - Capa Dura - Porta Documentos - Miolo SUS,Cadernos e cadernetas,60.0,,,,"https://cf.shopee.com.br/file/br-11134207-81z1k-mh9fhdfrvev84b
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9ecn245b7k21
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9ecn246ps03b
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9ecn24axhcf9
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9ecn249iwwd2",https://shopee.com.br/product/932328654/22494705100,,sim
+CD07,Caderneta de Vacinação Personalizada Safari – Capa Dura – Porta Documentos – Miolo SUS,Cadernos e cadernetas,60.0,,,,"https://cf.shopee.com.br/file/br-11134207-81z1k-mh9fhdg09eyt05
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9fhdg0dmo58d
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9fhdg0c83p4a
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9fhdg0atj94a
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9fhdg0f18ld6",https://shopee.com.br/product/932328654/22999192477,,sim
+CD08,Caderneta de Vacinação Personalizada Ursinha Princesa – Capa Dura – Porta Documentos – Miolo SUS,Cadernos e cadernetas,60.0,,,,"https://cf.shopee.com.br/file/br-11134207-81z1k-mh9g2ceipybo0b
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9g2ceiu61097
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9g2ceisrgkb5
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9g2ceircw447",https://shopee.com.br/product/932328654/23999178007,,sim
+CD09,Caderneta de Vacinação Personalizada Ursinho – Capa Dura – Porta Documentos – Miolo SUS,Cadernos e cadernetas,60.0,,,,"https://cf.shopee.com.br/file/br-11134207-81z1k-mh9g2cecsg0091
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9fhdg0m22t7a
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9g2cecczr461
+https://cf.shopee.com.br/file/br-11134207-81z1k-mh9g2ceiojr8ea",https://shopee.com.br/product/932328654/58250758445,,sim
+CD10,Caderno Cartas para Deus 160 Páginas | Caderno de Oração Cristão Devocional para Anotações e Presente,Cadernos e cadernetas,55.0,,,,"https://cf.shopee.com.br/file/br-11134207-820lp-msmvg5wr0b9h12
+https://cf.shopee.com.br/file/br-11134207-820me-msmvg5wr1ptxd1
+https://cf.shopee.com.br/file/br-11134207-820lq-msmvg5wr4iytd6
+https://cf.shopee.com.br/file/br-11134207-820m4-msmvg5wr34ed0e
+https://cf.shopee.com.br/file/br-11134207-820la-ms5z7248969x70
+https://cf.shopee.com.br/file/br-11134207-820m8-ms5z7248akud3a",https://shopee.com.br/product/932328654/58216704709,,sim
+CD11,Caderno Personalizado Tema Jardim | 160 Páginas | Capa Dura | Com Nome | Caderno de Anotações,Cadernos e cadernetas,55.0,,,"Temas capa: Margarida, Trevo, Jardim Marg","https://cf.shopee.com.br/file/br-11134207-820lo-ms71wp0jztokdc
+https://cf.shopee.com.br/file/br-11134207-820ly-ms71wp0k2mtg43
+https://cf.shopee.com.br/file/br-11134207-820lj-ms71wp0k5fyc97
+https://cf.shopee.com.br/file/br-11134207-820m3-ms73de9452iu71
+https://cf.shopee.com.br/file/br-11134207-820lr-ms73de946h3a38
+https://cf.shopee.com.br/file/br-11134207-820lo-ms73de947vnqa8
+https://cf.shopee.com.br/file/br-11134207-820lz-ms73de94aosm2c",https://shopee.com.br/product/932328654/58216739157,,sim
+CD12,Caderno de Anotações Personalizado - 100 Folhas Ursinho Pooh,Cadernos e cadernetas,55.0,,,,"https://cf.shopee.com.br/file/br-11134207-81z1k-mi3knq3j9ibq3e
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi3knq3jaww67f
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi3knq3jcbgm66",https://shopee.com.br/product/932328654/58251778403,,sim
+CD13,Caderno de Anotações Personalizado Campo Vermelho - 100 Folhas,Cadernos e cadernetas,55.0,,,,"https://cf.shopee.com.br/file/br-11134207-81z1k-mi3lx7oaklj6f8
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi3lx7oaj6yq86
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi3lx7obwcu96e",https://shopee.com.br/product/932328654/58251780857,,sim
+CD14,Caderno de Anotações Personalizado Jesus - 100 Folhas,Cadernos e cadernetas,55.0,,,,"https://cf.shopee.com.br/file/br-11134207-81z1k-mi3knq3jhxqebc
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi3knq3jjcau6e
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi3knq3jkqva0c",https://shopee.com.br/product/932328654/22299226694,,sim
+CD15,Caderno de Brochura Personalizado Grande A4 | 48 ou 96 Folhas | Capa com Nome,Cadernos e cadernetas,29.9,48.9,,"Folhas: 48, 96","https://cf.shopee.com.br/file/br-11134207-820l8-mumww3d6gg7757
+https://cf.shopee.com.br/file/br-11134207-820lu-mumww3d916gw1c
+https://cf.shopee.com.br/file/br-11134207-820mc-mumww3d92l1c46
+https://cf.shopee.com.br/file/br-11134201-820lb-mumwy3lgf6rk46
+https://cf.shopee.com.br/file/br-11134201-820m3-mumwve40yupu0e
+https://cf.shopee.com.br/file/br-11134201-820mf-mumwtg1t2neo9a
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjfv9v1v0yyrd8
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjfv9v1v2dj7a7",https://shopee.com.br/product/932328654/58253206096,,sim
+CD16,Kit de divisórias,Cadernos e cadernetas,23.0,,,,"https://cf.shopee.com.br/file/br-11134207-820l5-mwaetebdq800b1
+https://cf.shopee.com.br/file/br-11134207-820lm-mwaetebdt14we9
+https://cf.shopee.com.br/file/br-11134207-820lo-mwaetebdvu9s0b
+https://cf.shopee.com.br/file/br-11134207-820lz-mwaetebdyneob4
+https://cf.shopee.com.br/file/br-11134207-820lb-mwaetebe1gjk8a",https://shopee.com.br/product/932328654/58274673850,,sim
+BT01,"Botton Friends - Broche Alfinete KIT COM 6 4,4 cm","Bottons, ímãs e chaveiros",35.0,,,"Tamanho: Médio - 4,4Cm","https://cf.shopee.com.br/file/br-11134207-820lf-mqz80t6mkefa7a
+https://cf.shopee.com.br/file/br-11134207-820m0-mqz80t6mlszqcf
+https://cf.shopee.com.br/file/br-11134207-820m5-mqz80t6t1kp3ee
+https://cf.shopee.com.br/file/br-11134207-820l6-mqxspyupro5gb6
+https://cf.shopee.com.br/file/br-11134207-820l6-mqz80t6t064n0d",https://shopee.com.br/product/932328654/58214798855,,sim
+BT02,"Botton Personalizado Com A Sua Arte - Broche Alfinete 3,8 ou 4,4 cm","Bottons, ímãs e chaveiros",96.0,330.0,,"Tamanho: Médio - 4,4Cm","https://cf.shopee.com.br/file/br-11134207-820lb-mqz80t6t5sef83
+https://cf.shopee.com.br/file/br-11134207-820lw-mqz80t6t4dtz0a
+https://cf.shopee.com.br/file/br-11134207-820lg-mqz80t6t76yvda
+https://cf.shopee.com.br/file/br-11134207-820l5-mqz80t6t8ljb68",https://shopee.com.br/product/932328654/58214799817,,sim
+BT03,"Bottons Personalizados 3,2 cm","Bottons, ímãs e chaveiros",50.0,125.0,,"Unidades por pacote: 20, 50","https://cf.shopee.com.br/file/br-11134207-820lg-mqxspyv0dqmc59
+https://cf.shopee.com.br/file/br-11134207-820lc-mqxspyv0jcw400
+https://cf.shopee.com.br/file/br-11134207-820m0-mqxspyusxfd281
+https://cf.shopee.com.br/file/br-11134207-820l8-mqxspyv0gjr8ce
+https://cf.shopee.com.br/file/br-11134207-820l6-mqxspyupro5gb6
+https://cf.shopee.com.br/file/br-11134207-820m6-mqxspyv0hybof3",https://shopee.com.br/product/932328654/58214709472,,sim
+BT04,Bottons Personalizados outubro rosa novembro azul,"Bottons, ímãs e chaveiros",69.9,278.9,,"Tamanho: Pequeno  - 3,2Cm, Médio - 4,4Cm, Grande - 5,8Cm","https://cf.shopee.com.br/file/br-11134207-820lr-mukws21n6pz420
+https://cf.shopee.com.br/file/br-11134207-820ld-mukws21n84jkef
+https://cf.shopee.com.br/file/br-11134207-820m0-mqxspyusxfd281
+https://cf.shopee.com.br/file/br-11134207-820mg-mtgx29sb8kcgdc",https://shopee.com.br/product/932328654/58214602915,,sim
+BT05,Bottons outubro rosa,"Bottons, ímãs e chaveiros",79.9,229.9,,"Tamanho: Pequeno  - 3,2Cm, Médio - 4,4Cm","https://cf.shopee.com.br/file/br-11134207-820l7-mukws21n9j40b0
+https://cf.shopee.com.br/file/br-11134207-820ln-mtgx29sb5r7k48
+https://cf.shopee.com.br/file/br-11134207-820lx-mtgx29sb75s0ac",https://shopee.com.br/product/932328654/58218837702,,sim
+BT06,"Chaveiro Botton Personalizado 4,4cm | Lembrancinha Personalizada","Bottons, ímãs e chaveiros",80.0,290.0,,"Tamanho: Médio - 4,4Cm","https://cf.shopee.com.br/file/br-11134207-820lc-mui748mencao99
+https://cf.shopee.com.br/file/br-11134207-820l9-mui748mkjg1t3b
+https://cf.shopee.com.br/file/br-11134207-820lw-mtjii3k57jlu53
+https://cf.shopee.com.br/file/br-11134207-820lb-mtjii3k5651efa",https://shopee.com.br/product/932328654/58268983286,,sim
+BT07,Ímãs de Geladeira Personalizado com Foto Botton - Personalize do seu jeito,"Bottons, ímãs e chaveiros",34.0,60.0,,"Tamanho: Médio - 5,8 Cm","https://cf.shopee.com.br/file/br-11134207-820ma-mui748merk00a0
+https://cf.shopee.com.br/file/br-11134207-820m9-mui748mesykg32",https://shopee.com.br/product/932328654/58220846198,,sim
+CX01,Caixa Tipo Maleta com Aplique 3D Tema Borboletas | Lembrancinha Personalizada,Caixinhas e lembrancinhas,36.0,100.0,,"Quantidade: 8, 12, 20, 25","https://cf.shopee.com.br/file/br-11134207-81ztc-mjucrf1euqkmc5
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjucrf1g7wg357
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjvd4fkwsah2d2",https://shopee.com.br/product/932328654/22399331430,,sim
+CX02,Caixinha Maletinha Lembrancinha de Festa - Fazendinha Rosa PEGUE E MONTE personalizadas,Caixinhas e lembrancinhas,26.9,80.7,,"Quantidade: 10, 15, 20, 25, 30","https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7l8wg5h63
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3k84hax51h5f
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj8ofb05
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3k84hahosl86",https://shopee.com.br/product/932328654/22394223448,,sim
+CX03,Caixinha Maletinha PEGUE E MONTE - TOY STORY Lembrancinhas de Festa personalizadas,Caixinhas e lembrancinhas,26.9,80.7,,"Quantidade: 10, 15, 20, 25, 30","https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7liw1bb18
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7liyug7d5
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj5vafc1",https://shopee.com.br/product/932328654/22398720004,,sim
+CX04,Caixinha Milk Personalizada Fazendinha Rosa - Lembrancinha de Festa PEGUE E MONTE,Caixinhas e lembrancinhas,26.9,80.7,,"Quantidade: 10, 15, 20, 25, 30","https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lhka07c0
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lhzq936b
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7l81jnp75
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7liumqva7",https://shopee.com.br/product/932328654/22498720080,,sim
+CX05,Caixinha Milk Personalizada Toy Story - Lembrancinha de Festa PEGUE E MONTE,Caixinhas e lembrancinhas,26.9,80.7,,"Quantidade: 10, 15, 20, 25, 30","https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj1nl3d5
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj79uv33
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj090nd4",https://shopee.com.br/product/932328654/19399847539,,sim
+CX06,Caixinha Natal Personalizada – Papai Noel / Mamãe Noel,Caixinhas e lembrancinhas,35.9,109.9,,"Quantidade: 12, 16, 20, 24, 28, 32, 36, 40","https://cf.shopee.com.br/file/br-11134207-81z1k-mi3ebqzw5r0j03
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi3ebqzw75kzf5
+https://cf.shopee.com.br/file/br-11134207-81z1k-mi3knq3h2uir83",https://shopee.com.br/product/932328654/58251777800,,sim
+CX07,Caixinha personalizada tipo Maleta redonda com Aplique 3D Minnie| Lembrancinhas,Caixinhas e lembrancinhas,36.0,83.0,,"Quantidade: 8, 12, 20","https://cf.shopee.com.br/file/br-11134207-81ztc-mjvd4fkz0cua17
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjvd4fkzim82c9
+https://cf.shopee.com.br/file/br-11134207-81ztc-mjvd4fkwtp1i8b",https://shopee.com.br/product/932328654/58253985649,,sim
+CX08,Kit Personalizado - Caixinhas Jardim das Borboletas Lembrancinhas de Festa - PEGUE E MONTE,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mbin7n2uhto8ae
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbin7n16202q8a
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbin7n0227z6ad
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbin7n2udlywc3
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbin7n0bz05440
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbin7n0lyliw20",https://shopee.com.br/product/932328654/22394185092,,sim
+CX09,Kit Personalizado - Caixinhas Looney Tunes Menino Lembrancinhas de Festa - PEGUE E MONTE,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mblczbl664jcd6
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczbl5qoagad
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczbl5b81kcd
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblg5q02c0
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblfatia4d
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblfq9r625",https://shopee.com.br/product/932328654/23298682994,,sim
+CX10,Kit Personalizado - Caixinhas Minnie Safari Rosa Lembrancinhas de Festa - PEGUE E MONTE,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblgbc9u90
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblg74ki3a
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblg8j4y97
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblg9xpe8d
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblgcquaef",https://shopee.com.br/product/932328654/23594181405,,sim
+CX11,Kit Personalizado - Caixinhas Stitch menina Lembrancinhas de Festa - PEGUE E MONTE,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblgid42e0
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblggyjm0e
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblgfjz6cd
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblgjroi92
+https://cf.shopee.com.br/file/br-11134207-7r98o-mblczblge5eq78",https://shopee.com.br/product/932328654/23398682781,,sim
+CX12,Kit Personalizado - Caixinhas Três Porquinhos Lembrancinhas de Festa - PEGUE E MONTE,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih45f46ja4
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih44n0tc2c
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih45ukffcd
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46a0ob28
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih44y9cw00
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46a0o03f
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih44znxn92
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih44k7og24
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46bf8r94",https://shopee.com.br/product/932328654/22498731128,,sim
+CX13,PEGUE E MONTE - Caixinhas Personalizadas Fazendinha Rosa Lembrancinhas de Festa,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7li3xyf1a
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lhka07c0
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lhzq936b
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7liumqva7
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7l81jnp75
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7l8gzwld7
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7l8wg5h63
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7l7m3eta5
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lhloslab",https://shopee.com.br/product/932328654/22698723545,,sim
+CX14,PEGUE E MONTE - Caixinhas Personalizadas Minnie Rosa Lembrancinhas de Festa,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mbbib69megsvc1
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbbev075uemn79
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbbib69mfvdba7
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbbev07600wf73
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbbib69mh9xr3a
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbbev0762u1ba4
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbbib69md28f60",https://shopee.com.br/product/932328654/22494172054,,sim
+CX15,PEGUE E MONTE - Caixinhas Personalizadas Urso Aviador Azul Lembrancinhas de Festa,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mbdvi4dqx4vt3a
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbdvi4e0fvrj3f
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbdvi4drcl4p6d
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbdvi4drs1dl85
+https://cf.shopee.com.br/file/br-11134207-7r98o-mbdvi4dqhomxed",https://shopee.com.br/product/932328654/23594174033,,sim
+CX16,PEGUE E MONTE - Kit Caixinhas Personalizadas Margaridas menina Lembrancinhas de Festa,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mckqg9emrm692b
+https://cf.shopee.com.br/file/br-11134207-7r98o-mckqg9ewoef564
+https://cf.shopee.com.br/file/br-11134207-7r98o-mckqg9en71v6ac
+https://cf.shopee.com.br/file/br-11134207-7r98o-mckqg9ex3uo128",https://shopee.com.br/product/932328654/23494248126,,sim
+CX17,PEGUE E MONTE - Kit Caixinhas Personalizadas Princesas Rosa Lembrancinhas de Festa,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46h1ij5b
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46ctt785
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46o2cr28
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46mnsbc1
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46fmy371
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46junf08
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46e8dnbb
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46l97v0f
+https://cf.shopee.com.br/file/br-11134207-7r98o-mcb4ih46ig2zca",https://shopee.com.br/product/932328654/19998274378,,sim
+CX18,PEGUE E MONTE - Kit Caixinhas Personalizadas Toy Story Lembrancinhas de Festa,Caixinhas e lembrancinhas,35.9,129.9,,"Acabamento: Com Laço + Pedra Decorativa, Sem Laço","https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj4gpz3f
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj1nl3d5
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj79uv33
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj090nd4
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7liyug7d5
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7liw1bb18
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj5vafc1
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lixfvr43
+https://cf.shopee.com.br/file/br-11134207-7r98o-mc3jo7lj325j75",https://shopee.com.br/product/932328654/23494217395,,sim
