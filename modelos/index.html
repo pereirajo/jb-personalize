@@ -139,6 +139,7 @@ function abrir(i){
       <h2>${esc(p.nome)}</h2>
       <div class="preco">${esc(precoTexto(p))}</div>
       <p class="desc">${esc(p.descricao)}</p>
+      ${p.opcoes&&p.opcoes.includes(":")?`<p class="desc"><b>${esc(p.opcoes.split(":")[0])}:</b> ${esc(p.opcoes.split(":").slice(1).join(":"))}</p>`:""}
       <div class="acoes">
         <a class="btn btn-wa" target="_blank" rel="noopener" href="${waLink(msg)}">${$("#waFab").innerHTML} Pedir pelo WhatsApp</a>
         <button class="btn btn-foto" id="envFoto" hidden>📷 Enviar a foto do modelo</button>

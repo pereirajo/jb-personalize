@@ -20,7 +20,7 @@ def ler_config():
     return cfg
 
 def baixar(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "jb-catalogo/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 
@@ -90,7 +90,7 @@ def main():
         if codigo in vistos: avisos.append(f"Linha {n}: código {codigo} repetido, pulei."); continue
         vistos.add(codigo)
         fotos = []
-        for k, src in enumerate(re.split(r"[\s,;]+", r.get("fotos", "")), start=1):
+        for k, src in enumerate(re.split(r"[\s,;]+", r.get("fotos", ""))[:6], start=1):
             if not src: continue
             nome_arq = f"{codigo}-{k}.jpg"
             try:
@@ -100,7 +100,7 @@ def main():
         if not fotos: avisos.append(f"Linha {n} ({codigo}): sem foto, pulei."); continue
         produtos.append({"codigo": codigo, "nome": r["nome"], "categoria": r.get("categoria") or "Outros",
                          "preco_de": numero(r.get("preco_de")), "preco_ate": numero(r.get("preco_ate")),
-                         "descricao": r.get("descricao", ""), "fotos": fotos,
+                         "descricao": r.get("descricao", ""), "opcoes": r.get("opcoes", ""), "fotos": fotos,
                          "link_shopee": r.get("link_shopee", ""), "destaque": r.get("destaque", "")})
 
     # Página inicial
@@ -117,7 +117,7 @@ def main():
     e = html.escape
     for p in produtos:
         url = f"{cfg['site_url']}/p/{quote(p['codigo'])}/"
-        desc_curta = f"{preco_texto(p)} · " + " ".join(p["descricao"].split())[:140]
+        desc_curta = f"{preco_texto(p)} · " + " ".join((p["descricao"] or p["opcoes"] or "Feito à mão e personalizado com carinho.").split())[:140]
         miniaturas = "".join(f'<button data-src="../../{f}" aria-current="{str(i==0).lower()}"><img src="../../{f}" alt=""></button>'
                              for i, f in enumerate(p["fotos"])) if len(p["fotos"]) > 1 else ""
         shopee = (f'<a class="btn-link" target="_blank" rel="noopener" href="{e(p["link_shopee"] or cfg["shopee"])}">Prefere comprar pela Shopee?</a>'
@@ -125,7 +125,7 @@ def main():
         pag = modelo
         for k, v in {"__OG__": og_tags(p["nome"], desc_curta, url, f"{cfg['site_url']}/{p['fotos'][0]}"),
                      "__TITULO__": e(p["nome"]), "__CATEGORIA__": e(p["categoria"]), "__CODIGO__": e(p["codigo"]),
-                     "__PRECO__": e(preco_texto(p)), "__DESCRICAO__": e(p["descricao"]),
+                     "__PRECO__": e(preco_texto(p)), "__OPCOES__": (f'<p class="desc"><b>{e(p["opcoes"].split(":",1)[0])}:</b> {e(p["opcoes"].split(":",1)[1])}</p>' if ":" in p["opcoes"] else ""), "__DESCRICAO__": e(p["descricao"]),
                      "__FOTO__": f"../../{p['fotos'][0]}", "__MINIATURAS__": miniaturas,
                      "__WA__": e(f"https://wa.me/{cfg['whatsapp']}?text={quote(mensagem_wa(cfg, p))}"),
                      "__WA_GERAL__": e(f"https://wa.me/{cfg['whatsapp']}?text={quote('Oi, Camila! 💖 Vim pelo catálogo da JB Personalize.')}"),
