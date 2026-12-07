@@ -31,6 +31,7 @@ jobs:
       - name: A planilha mudou?
         id: mudou
         run: |
+          mkdir -p dados
           if [ -n "$PLANILHA_CSV" ]; then curl -fsSL "$PLANILHA_CSV" -o /tmp/planilha.csv; else cp produtos-exemplo.csv /tmp/planilha.csv; fi
           novo=$(sha256sum /tmp/planilha.csv | cut -d' ' -f1)
           antigo=$(cat dados/planilha.sha256 2>/dev/null || true)
