@@ -16,7 +16,10 @@ TAM_FOTO = 900
 def ler_config():
     cfg = json.load(open(os.path.join(AQUI, "config.json"), encoding="utf-8"))
     cfg["planilha_csv"] = os.environ.get("PLANILHA_CSV") or cfg["planilha_csv"]
+    dominio = (os.environ.get("DOMINIO") or cfg.get("dominio") or "").strip().lower()
+    if dominio: cfg["site_url"] = f"https://{dominio}"
     cfg["site_url"] = (os.environ.get("SITE_URL") or cfg["site_url"]).rstrip("/")
+    cfg["dominio"] = dominio
     return cfg
 
 def baixar(url):
@@ -135,6 +138,7 @@ def main():
         open(os.path.join(SAIDA, "p", p["codigo"], "index.html"), "w", encoding="utf-8").write(pag)
 
     open(os.path.join(SAIDA, ".nojekyll"), "w").close()
+    if cfg["dominio"]: open(os.path.join(SAIDA, "CNAME"), "w").write(cfg["dominio"] + "\n")
     print(f"OK: {len(produtos)} produtos gerados em {SAIDA}")
     for a in avisos: print("AVISO:", a)
     if not produtos: sys.exit("Nenhum produto válido na planilha.")

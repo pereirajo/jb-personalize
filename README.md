@@ -18,3 +18,10 @@ nome + código + link para o WhatsApp Business da Camila.
 
 ## Rodar localmente
     pip install pillow && python gerar.py && python -m http.server -d site
+
+## Domínio próprio
+1. Registre o domínio (ex.: no Registro.br) e crie no DNS:
+   - `@` → registros A: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+   - `www` → CNAME: pereirajo.github.io
+2. Coloque o domínio em `config.json` → `"dominio"` (sem https://).
+3. Settings > Pages > Custom domain: o mesmo domínio, e marque **Enforce HTTPS** quando liberar.
